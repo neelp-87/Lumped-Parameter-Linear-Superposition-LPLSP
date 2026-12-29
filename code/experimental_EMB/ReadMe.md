@@ -1,4 +1,4 @@
-#### Experimental EMB Application
+# Experimental EMB Application
 
 An extension of the LPLSP methodology for experimentally measured electromechanical brake (EMB) electronic control unit (ECU) systems.
 
@@ -12,8 +12,30 @@ The study-specific implementation includes:
 - Fitted electrical-loss and thermal-network parameters
 - A representative example demonstrating the workflow
 
-Location: `code/experimental_EMB/`
+## Files 
+### ROM Code: `code/experimental_EMB/EMB_ROM.ipynb`
+### Training Data: Only sample data is included. The experimental datasets are	not publicly available due to proprietary restrictions.
+#### Thermocouple 
+- Training_Thermocouple
 
-# References
+#### Thermistor
+- Training_Thermistor
+
+### Test Data:
+#### Thermocouple 
+- Test_Thermocouple
+
+#### Thermistor
+- Test_Thermistor
+
+### Output File: prediction.xlsx
+
+### Parameters
+- model_params.json
+- biases.json
+- R_est.npy
+- K_est.npy
+
+## References
 
 1. Padmanabhan, N. and Neely, J., 2026. A Data-Efficient Physics-Informed Reduced Order Thermal Model for an Electronic Control Unit of an Electromechanical Brake System. arXiv preprint arXiv:2612.15553. 
