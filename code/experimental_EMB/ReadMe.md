@@ -14,22 +14,19 @@ The study-specific implementation includes:
 
 ## Files 
 ### ROM Code: `code/experimental_EMB/EMB_ROM.ipynb`
-### Training Data:
+### Training Data: Only sample data is included. The experimental datasets are	not publicly available due to proprietary restrictions.
 #### Thermocouple 
-- Training_40kN_1_Thermocouple
-- Training_40kN_2_Thermocouple
-- Training_70kN_1_Thermocouple
+- Training_Thermocouple
 
 #### Thermistor
-- Training_45kN_Thermistor
-- Training_70kN_Thermistor
+- Training_Thermistor
 
 ### Test Data:
 #### Thermocouple 
-- Test_40kN
+- Test_Thermocouple
 
 #### Thermistor
-- Test_2_50kN
+- Test_Thermistor
 
 ### Output File: prediction.xlsx
 
