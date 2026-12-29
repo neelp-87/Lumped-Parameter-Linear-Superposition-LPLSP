@@ -106,3 +106,5 @@ Padmanabhan, N., "A Scalable Approach for Transient Thermal Modeling of Automoti
 ### [3] Ensemble Parameter Estimation to improve overall speed of ROM development and computation speed of ROM for new unseen inputs
 Padmanabhan, N., "Rapid Modeling of Transient Thermal Systems through Ensemble Parameter Estimation Applied to the Lumped Parameter Linear Superposition Method," SAE Technical Paper Series, January 1, 2026, https://doi.org/10.4271/2026-01-5034.
 
+### [4] Reduced Order Model of an Experimental System of Electro-mechanical Brake (EMB)
+Padmanabhan, N. and Neely, J., 2026. A Data-Efficient Physics-Informed Reduced Order Thermal Model for an Electronic Control Unit of an Electromechanical Brake System. arXiv preprint arXiv:2612.15553.
